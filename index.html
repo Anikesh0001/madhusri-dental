@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Madhusri Dental Clinic — Dental &amp; Smile Care</title>
+<meta name="description" content="Madhusri Dental Clinic — Dental &amp; Smile Care. Madhusri Dental Clinic in Mysuru, Karnataka — implants, smile makeovers, braces, root canal and complete family dentistry. Book on WhatsApp." />
+<meta name="robots" content="noindex, nofollow" /><!-- DRAFT/SAMPLE: remove this line when the site goes live on the real domain -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --teal:#d6336c; --teal-d:#a61e4d; --teal-l:#ffe3ec;
+    --navy:#0f2a3f; --ink:#13303f; --muted:#5b7482;
+    --gold:#c9a24b; --cream:#fbf8f3; --line:#e6ecef; --white:#ffffff;
+    --shadow:0 18px 50px -24px rgba(15,42,63,.35);
+    --radius:20px;
+    --max:1180px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--white);line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3,.serif{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.15;color:var(--navy);letter-spacing:-.01em}
+  a{color:inherit;text-decoration:none}
+  img{max-width:100%;display:block}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+  section{padding:84px 0}
+  .eyebrow{display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:14px}
+  .lead{color:var(--muted);font-size:1.06rem;max-width:620px}
+  .btn{display:inline-flex;align-items:center;gap:9px;font-weight:600;font-size:.98rem;padding:14px 26px;border-radius:999px;cursor:pointer;border:1.5px solid transparent;transition:.2s;white-space:nowrap}
+  .btn-primary{background:var(--teal);color:#fff;box-shadow:0 12px 24px -10px rgba(14,155,147,.6)}
+  .btn-primary:hover{background:var(--teal-d);transform:translateY(-2px)}
+  .btn-ghost{background:#fff;color:var(--navy);border-color:var(--line)}
+  .btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+  .btn-wa{background:#25d366;color:#fff}
+  .btn-wa:hover{background:#1ebe5a;transform:translateY(-2px)}
+
+  /* NAV */
+  header.nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.88);backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+  .nav-inner{display:flex;align-items:center;justify-content:space-between;height:72px}
+  .brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-weight:600;font-size:1.22rem;color:var(--navy)}
+  .brand .mark{width:38px;height:38px;border-radius:11px;background:linear-gradient(135deg,var(--teal),var(--teal-d));display:grid;place-items:center;color:#fff;flex:0 0 auto}
+  .brand small{display:block;font-family:'Inter',sans-serif;font-weight:500;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:var(--teal);margin-top:1px}
+  nav.links{display:flex;align-items:center;gap:28px}
+  nav.links a{font-size:.94rem;font-weight:500;color:var(--ink);opacity:.85}
+  nav.links a:hover{color:var(--teal);opacity:1}
+  .nav-cta{display:flex;align-items:center;gap:12px}
+  .menu-btn{display:none;background:none;border:0;cursor:pointer;padding:8px}
+  .menu-btn span{display:block;width:24px;height:2px;background:var(--navy);margin:5px 0;transition:.25s}
+
+  /* HERO */
+  .hero{background:
+     radial-gradient(1200px 500px at 85% -10%, #e9f7f5 0%, rgba(233,247,245,0) 60%),
+     linear-gradient(180deg,#fbfdfd 0%, #ffffff 100%);
+     overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:52px;align-items:center;padding:70px 20px 80px}
+  .hero h1{font-size:clamp(2.3rem,4.6vw,3.5rem)}
+  .hero h1 .hl{color:var(--teal);font-style:italic}
+  .hero p.lead{margin:22px 0 30px}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:14px}
+  .trust{display:flex;flex-wrap:wrap;gap:22px;margin-top:34px}
+  .trust div{display:flex;align-items:center;gap:9px;font-size:.9rem;font-weight:600;color:var(--navy)}
+  .trust svg{color:var(--teal);flex:0 0 auto}
+  .hero-visual{position:relative}
+  .hero-img{border-radius:28px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:linear-gradient(145deg,#d8efec,#eaf6f4)}
+  .hero-img img{width:100%;height:100%;object-fit:cover}
+  .float-card{position:absolute;left:-18px;bottom:28px;background:#fff;border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);display:flex;align-items:center;gap:13px;max-width:255px}
+  .float-card .ic{width:44px;height:44px;border-radius:12px;background:var(--teal-l);display:grid;place-items:center;color:var(--teal);flex:0 0 auto}
+  .float-card b{display:block;font-size:.95rem;color:var(--navy)}
+  .float-card span{font-size:.8rem;color:var(--muted)}
+  .float-top{position:absolute;right:-10px;top:26px;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);text-align:center}
+  .float-top b{font-family:'Fraunces',serif;font-size:1.5rem;color:var(--teal);display:block}
+  .float-top span{font-size:.72rem;color:var(--muted);letter-spacing:.04em}
+
+  /* MARQUEE / strip */
+  .strip{background:var(--navy);color:#cfe6e3}
+  .strip .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px;padding:26px 20px;text-align:center}
+  .strip .item{flex:1 1 150px}
+  .strip b{font-family:'Fraunces',serif;font-size:1.9rem;color:#fff;display:block}
+  .strip span{font-size:.82rem;letter-spacing:.04em;opacity:.8}
+
+  /* SECTION HEAD */
+  .sec-head{text-align:center;max-width:640px;margin:0 auto 52px}
+  .sec-head h2{font-size:clamp(1.8rem,3.4vw,2.5rem)}
+  .sec-head p{color:var(--muted);margin-top:14px}
+
+  /* SERVICES */
+  .services{background:var(--cream)}
+  .grid{display:grid;gap:22px}
+  .cards-3{grid-template-columns:repeat(3,1fr)}
+  .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:30px 26px;transition:.25s}
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:transparent}
+  .card .ic{width:54px;height:54px;border-radius:14px;background:var(--teal-l);display:grid;place-items:center;color:var(--teal);margin-bottom:18px}
+  .card h3{font-size:1.2rem;margin-bottom:9px}
+  .card p{font-size:.93rem;color:var(--muted)}
+
+  /* WHY */
+  .why-grid{display:grid;grid-template-columns:1fr 1fr;gap:54px;align-items:center}
+  .why-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:1/1;background:linear-gradient(145deg,#eaf6f4,#d8efec)}
+  .why-img img{width:100%;height:100%;object-fit:cover}
+  .feat{display:flex;gap:16px;margin-top:26px}
+  .feat .ic{width:46px;height:46px;border-radius:12px;background:var(--teal-l);display:grid;place-items:center;color:var(--teal);flex:0 0 auto}
+  .feat h3{font-size:1.1rem;margin-bottom:4px}
+  .feat p{font-size:.92rem;color:var(--muted)}
+
+  /* BEFORE/AFTER */
+  .ba{background:var(--navy);color:#fff}
+  .ba h2,.ba .sec-head p{color:#fff}
+  .ba .sec-head p{opacity:.8}
+  .ba-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .ba-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--radius);overflow:hidden}
+  .ba-imgs{display:grid;grid-template-columns:1fr 1fr}
+  .ba-imgs figure{position:relative;aspect-ratio:1/1;background:#163a52}
+  .ba-imgs img{width:100%;height:100%;object-fit:cover}
+  .ba-imgs figcaption{position:absolute;top:10px;left:10px;font-size:.7rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:rgba(15,42,63,.7);color:#fff;padding:4px 9px;border-radius:999px}
+  .ba-imgs figure.after figcaption{background:var(--teal)}
+  .ba-card p{padding:16px 18px;font-size:.9rem;color:#cfe6e3}
+
+  /* DOCTOR */
+  .doc-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:52px;align-items:center}
+  .doc-img{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);aspect-ratio:4/5;background:linear-gradient(145deg,#eaf6f4,#d8efec)}
+  .doc-img img{width:100%;height:100%;object-fit:cover}
+  .doc-sign{font-family:'Fraunces',serif;font-style:italic;font-size:1.2rem;color:var(--teal);margin-top:18px}
+
+  /* TESTIMONIALS */
+  .tst{background:var(--cream)}
+  .tst-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .tst-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 26px}
+  .stars{color:var(--gold);letter-spacing:2px;margin-bottom:14px}
+  .tst-card p{font-size:.96rem;color:var(--ink)}
+  .tst-who{display:flex;align-items:center;gap:12px;margin-top:20px}
+  .tst-who .av{width:44px;height:44px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700;flex:0 0 auto}
+  .tst-who b{font-size:.92rem;color:var(--navy)}
+  .tst-who span{font-size:.8rem;color:var(--muted)}
+
+  /* FAQ */
+  .faq-list{max-width:780px;margin:0 auto;display:flex;flex-direction:column;gap:14px}
+  .faq-item{border:1px solid var(--line);border-radius:14px;background:#fff;overflow:hidden}
+  .faq-q{width:100%;text-align:left;background:none;border:0;padding:20px 22px;font-size:1.02rem;font-weight:600;color:var(--navy);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px}
+  .faq-q .pl{color:var(--teal);font-size:1.4rem;transition:.25s;flex:0 0 auto}
+  .faq-item.open .faq-q .pl{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.95rem}
+  .faq-a div{padding:0 22px 20px}
+
+  /* BOOK / CONTACT */
+  .book{background:linear-gradient(160deg,#0f2a3f 0%,#124a4a 100%);color:#fff}
+  .book h2{color:#fff}
+  .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:46px;align-items:start}
+  .book-info h2{font-size:clamp(1.8rem,3.2vw,2.4rem)}
+  .book-info .lead{color:#cfe6e3;opacity:.92;margin-top:14px}
+  .info-row{display:flex;gap:15px;margin-top:24px;align-items:flex-start}
+  .info-row .ic{width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;color:#8fe3db;flex:0 0 auto}
+  .info-row b{display:block;font-size:.96rem}
+  .info-row span{font-size:.9rem;color:#bcd7d3}
+  .info-row a{color:#fff}
+  .form-card{background:#fff;border-radius:22px;padding:30px 28px;box-shadow:var(--shadow);color:var(--ink)}
+  .form-card h3{font-size:1.3rem;margin-bottom:6px}
+  .form-card p.sub{font-size:.9rem;color:var(--muted);margin-bottom:20px}
+  .field{margin-bottom:15px}
+  .field label{display:block;font-size:.82rem;font-weight:600;color:var(--navy);margin-bottom:6px}
+  .field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1.5px solid var(--line);border-radius:11px;font-family:inherit;font-size:.95rem;background:#fbfdfd;transition:.2s}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--teal);background:#fff}
+  .form-card .btn{width:100%;justify-content:center;margin-top:6px}
+  .form-note{font-size:.78rem;color:var(--muted);text-align:center;margin-top:12px}
+
+  /* MAP */
+  .map-sec{padding:0}
+  .map-sec iframe{width:100%;height:380px;border:0;display:block;filter:grayscale(.1)}
+
+  /* FOOTER */
+  footer{background:#0b2233;color:#9fbac6;padding:60px 0 28px}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:40px}
+  footer .brand{color:#fff;margin-bottom:16px}
+  footer .brand small{color:#d6336c}
+  footer p{font-size:.9rem;max-width:300px}
+  footer h4{color:#fff;font-size:.85rem;letter-spacing:.1em;text-transform:uppercase;margin-bottom:16px;font-weight:700}
+  footer ul{list-style:none}
+  footer ul li{margin-bottom:10px;font-size:.92rem}
+  footer ul a:hover{color:#d6336c}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);padding-top:22px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:.82rem}
+
+  /* FLOATING WA */
+  .wa-float{position:fixed;right:20px;bottom:22px;z-index:60;background:#25d366;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;box-shadow:0 12px 30px -8px rgba(37,211,102,.7);animation:pulse 2.4s infinite}
+  .wa-float:hover{transform:scale(1.08)}
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+  /* reveal — only hides when JS is active (progressive enhancement) */
+  .js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s ease}
+  .js .reveal.in{opacity:1;transform:none}
+  @media(prefers-reduced-motion:reduce){.js .reveal{opacity:1;transform:none;transition:none}}
+
+  /* RESPONSIVE */
+  @media(max-width:920px){
+    .hero-grid,.why-grid,.doc-grid,.book-grid{grid-template-columns:1fr}
+    .hero-visual{max-width:420px;margin:0 auto;width:100%}
+    .cards-3,.ba-grid,.tst-grid{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav.links,.nav-cta .btn-ghost{display:none}
+    .menu-btn{display:block}
+    nav.links.show{display:flex;position:absolute;top:72px;left:0;right:0;flex-direction:column;background:#fff;border-bottom:1px solid var(--line);padding:16px 20px;gap:16px;box-shadow:var(--shadow)}
+  }
+  @media(max-width:560px){
+    section{padding:60px 0}
+    .cards-3,.ba-grid,.tst-grid,.foot-grid{grid-template-columns:1fr}
+    .hero h1{font-size:2.1rem}
+    .strip b{font-size:1.5rem}
+    .float-card{left:8px}
+    .nav-inner{height:64px}
+    .brand{font-size:1.02rem;gap:8px;line-height:1.1}
+    .brand .mark{width:32px;height:32px;border-radius:9px}
+    .brand small{font-size:.54rem;letter-spacing:.12em}
+    .nav-cta .btn-primary{padding:11px 16px;font-size:.86rem}
+  }
+  @media(max-width:380px){
+    .brand small{display:none}
+    .nav-cta .btn-primary{padding:10px 14px;font-size:.82rem}
+  }
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js');</script>
+<!-- SAMPLE NOTE: remove when the clinic approves the site -->
+<p style="margin:0;padding:9px 20px;background:#0f2a3f;color:#fff;text-align:center;font-size:.82rem;line-height:1.45">Sample design, not the clinic's official website. Photos, reviews and treatment text are placeholders.</p>
+
+<!-- NAV -->
+<header class="nav">
+  <div class="wrap nav-inner">
+    <a href="#home" class="brand">
+      <span class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3c-3 0-4.5 1.3-6 1.3C4 4.3 3 5.6 3 8c0 3.2 1.1 7 2.2 9.6C5.9 19 6.6 21 7.8 21c1.3 0 1.4-1.6 2.1-3.2.5-1 1-1.4 2.1-1.4s1.6.4 2.1 1.4c.7 1.6.8 3.2 2.1 3.2 1.2 0 1.9-2 2.6-3.4C21.9 15 23 11.2 23 8c0-2.4-1-3.7-3-3.7-1.5 0-3 .7-6 .7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+      </span>
+      <span>Madhusri<small>Dental &amp; Smile Care</small></span>
+    </a>
+    <nav class="links" id="navlinks">
+      <a href="#services">Treatments</a>
+      <a href="#why">Why Us</a>
+      <a href="#results">Results</a>
+      <a href="#doctor">Our Team</a>
+      <a href="#faq">FAQ</a>
+      <a href="#book">Contact</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="tel:+919980544152" class="btn btn-ghost">Call Now</a>
+      <a href="#book" class="btn btn-primary">Book Appointment</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home" style="padding:0">
+  <div class="wrap hero-grid">
+    <div class="reveal">
+      <span class="eyebrow">Painless · Precise · Premium Dentistry</span>
+      <h1>A confident smile, <span class="hl">beautifully</span> engineered.</h1>
+      <p class="lead">From single-visit dental implants to full smile makeovers, Madhusri Dental Clinic blends advanced technology with a gentle, personal touch — so every visit feels calm, clean and completely cared for.</p>
+      <div class="hero-cta">
+        <a href="https://wa.me/919980544152?text=Hi%20Madhusri%20Dental%20Clinic%2C%20I'd%20like%20to%20book%20an%20appointment." class="btn btn-wa" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.519 5.26l-.999 3.648 3.969-1.615zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          WhatsApp Us
+        </a>
+        <a href="#book" class="btn btn-ghost">Book Online →</a>
+      </div>
+      <div class="trust">
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Implant Specialists</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Sterile &amp; Hygienic</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Painless Treatment</div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="Modern, calm dental treatment room at Madhusri Dental Clinic" loading="eager" />
+      </div>
+      <div class="float-top">
+        <b>4.9★</b><span>on Google</span>
+      </div>
+      <div class="float-card">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M8 2v4M16 2v4M3 10h18M5 6h14a2 2 0 012 2v12a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2z" stroke="currentColor" stroke-width="1.7"/></svg></span>
+        <div><b>Open Mon–Sat</b><span>10 AM – 7 PM · Message for a slot</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="wrap">
+    <div class="item"><b>4.9★</b><span>Google Rating</span></div>
+    <div class="item"><b>Mysuru</b><span>Karnataka</span></div>
+    <div class="item"><b>Mon–Sat</b><span>Open Six Days</span></div>
+    <div class="item"><b>10–7</b><span>Clinic Hours</span></div>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Our Treatments</span>
+      <h2>Everything your smile needs, under one roof</h2>
+      <p>Advanced care across implants, aesthetics and family dentistry — planned around your comfort and your budget.</p>
+    </div>
+    <div class="grid cards-3">
+      <div class="card reveal">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 2v20M7 7c0 3 2 4 5 4s5-1 5-4M8 12c0 2 1.5 3 4 3s4-1 4-3" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+        <h3>Dental Implants</h3>
+        <p>Permanent, natural-looking replacements for missing teeth — single tooth, bridges or full-arch, placed with precision.</p>
+      </div>
+      <div class="card reveal">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.5 5 5.5.8-4 3.9.9 5.5L12 21l-4.9 2.2.9-5.5-4-3.9 5.5-.8L12 3z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
+        <h3>Smile Makeover</h3>
+        <p>Veneers, crowns and cosmetic bonding designed digitally so you can preview your new smile before we begin.</p>
+      </div>
+      <div class="card reveal">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 12a9 9 0 1018 0 9 9 0 00-18 0z" stroke="currentColor" stroke-width="1.6"/><path d="M9 10h.01M15 10h.01M8 15c1 1.2 2.4 1.8 4 1.8s3-.6 4-1.8" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <h3>Teeth Whitening</h3>
+        <p>Safe, in-clinic whitening that lifts years of stains in a single sitting — brighter teeth, no sensitivity surprises.</p>
+      </div>
+      <div class="card reveal">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h10" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+        <h3>Braces &amp; Clear Aligners</h3>
+        <p>Straighten crowded or gapped teeth with modern braces or near-invisible aligners, for teens and adults.</p>
+      </div>
+      <div class="card reveal">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-4.5-9-9a5 5 0 019-3 5 5 0 019 3c-2 4.5-9 9-9 9z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <h3>Root Canal &amp; Fillings</h3>
+        <p>Gentle, single-sitting root canals and tooth-coloured fillings that save your natural teeth and stop the pain.</p>
+      </div>
+      <div class="card reveal">
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M9 11a4 4 0 100-8 4 4 0 000 8zM3 21a6 6 0 0112 0M17 8l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h3>Kids &amp; Family Dentistry</h3>
+        <p>Cleanings, check-ups and worry-free care for every age — building healthy habits that last a lifetime.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section id="why">
+  <div class="wrap why-grid">
+    <div class="why-img reveal">
+      <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80" alt="Dentist caring for a patient at Madhusri Dental Clinic" loading="lazy" />
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Why Madhusri Dental Clinic</span>
+      <h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Care that feels different from the first visit</h2>
+      <div class="feat">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><h3>Hospital-grade sterilisation</h3><p>Every instrument is autoclaved and sealed. Your safety is never a shortcut.</p></div>
+      </div>
+      <div class="feat">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 2M12 3a9 9 0 100 18 9 9 0 000-18z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <div><h3>Honest, transparent pricing</h3><p>Clear treatment plans and costs up front — no surprises, flexible EMI options available.</p></div>
+      </div>
+      <div class="feat">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 2a7 7 0 00-7 7c0 3 2 4 2 7h10c0-3 2-4 2-7a7 7 0 00-7-7zM9 21h6" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <div><h3>Latest technology</h3><p>Digital X-rays, intraoral scanning and painless techniques for faster, more comfortable results.</p></div>
+      </div>
+      <a href="#book" class="btn btn-primary" style="margin-top:30px">Book Your Consultation</a>
+    </div>
+  </div>
+</section>
+
+<!-- RESULTS / BEFORE AFTER -->
+<section class="ba" id="results">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow" style="color:#d6336c">Before &amp; After · sample photos</span>
+      <h2>Your before-and-after photos</h2>
+      <p>Stock photos for now. The clinic's own results go here, with each patient's permission.</p>
+    </div>
+    <div class="ba-grid">
+      <div class="ba-card reveal">
+        <div class="ba-imgs">
+          <figure class="before"><figcaption>Before</figcaption><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=400&q=80" alt="Before smile makeover" loading="lazy"/></figure>
+          <figure class="after"><figcaption>After</figcaption><img src="https://images.unsplash.com/photo-1588776813677-77aaf5595b83?auto=format&fit=crop&w=400&q=80" alt="After smile makeover" loading="lazy"/></figure>
+        </div>
+        <p>Full smile makeover with veneers — brighter, even and natural.</p>
+      </div>
+      <div class="ba-card reveal">
+        <div class="ba-imgs">
+          <figure class="before"><figcaption>Before</figcaption><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?auto=format&fit=crop&w=400&q=80" alt="Before dental implant" loading="lazy"/></figure>
+          <figure class="after"><figcaption>After</figcaption><img src="https://images.unsplash.com/photo-1598256989800-fe5f95da9787?auto=format&fit=crop&w=400&q=80" alt="After dental implant" loading="lazy"/></figure>
+        </div>
+        <p>Single-tooth implant that looks and feels completely natural.</p>
+      </div>
+      <div class="ba-card reveal">
+        <div class="ba-imgs">
+          <figure class="before"><figcaption>Before</figcaption><img src="https://images.unsplash.com/photo-1612277795421-9bc7706a4a34?auto=format&fit=crop&w=400&q=80" alt="Before whitening" loading="lazy"/></figure>
+          <figure class="after"><figcaption>After</figcaption><img src="https://images.unsplash.com/photo-1583947215259-38e31be8751f?auto=format&fit=crop&w=400&q=80" alt="After whitening" loading="lazy"/></figure>
+        </div>
+        <p>Professional whitening — several shades brighter in one visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOCTOR -->
+<section id="doctor">
+  <div class="wrap doc-grid">
+    <div class="doc-img reveal">
+      <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=700&q=80" alt="Lead dentist at Madhusri Dental Clinic" loading="lazy" />
+    </div>
+    <div class="reveal">
+      <span class="eyebrow">Meet Your Dentist</span>
+      <h2 style="font-size:clamp(1.7rem,3vw,2.3rem)">Expert hands, a gentle approach</h2>
+      <p class="lead" style="margin-top:16px">At Madhusri Dental Clinic, treatment is led by an experienced implant &amp; aesthetic dentistry team who take the time to listen, explain every option clearly, and design care around <em>you</em> — not a one-size-fits-all plan. Whether it's a routine cleaning or a full smile transformation, you're in calm, capable hands.</p>
+      <div class="trust" style="margin-top:26px">
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Implantology</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Cosmetic Dentistry</div>
+        <div><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M20 6L9 17l-5-5" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> Smile Design</div>
+      </div>
+      <p class="doc-sign">— The Madhusri Dental Clinic Team</p>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="tst">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Your Google reviews go here · sample text below</span>
+      <h2>Trusted by families across the city</h2>
+    </div>
+    <div class="tst-grid">
+      <div class="tst-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"I was terrified of dentists, but the team here made my implant completely painless. The clinic is spotless and they explained every step. Honestly the best dental experience I've had."</p>
+        <div class="tst-who"><span class="av">P</span><div><b>Sample review</b><br/><span>Dental Implant</span></div></div>
+      </div>
+      <div class="tst-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Got my smile makeover done before my wedding and I can't stop smiling in photos now. They showed me a digital preview first so I knew exactly what to expect. Worth every rupee."</p>
+        <div class="tst-who"><span class="av">R</span><div><b>Sample review</b><br/><span>Smile Makeover</span></div></div>
+      </div>
+      <div class="tst-card reveal">
+        <div class="stars">★★★★★</div>
+        <p>"We bring our whole family here. The doctors are patient with my kids and never push unnecessary treatment. Clean, friendly and genuinely caring — highly recommend."</p>
+        <div class="tst-who"><span class="av">A</span><div><b>Sample review</b><br/><span>Family Dentistry</span></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">Good to Know</span>
+      <h2>Frequently asked questions</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item"><button class="faq-q">Does a dental implant hurt? <span class="pl">+</span></button><div class="faq-a"><div>Not at all. Implants are placed under local anaesthesia, so you won't feel pain during the procedure. Most patients are surprised by how comfortable it is and return to normal routine the next day.</div></div></div>
+      <div class="faq-item"><button class="faq-q">How much do treatments cost? <span class="pl">+</span></button><div class="faq-a"><div>Every smile is different, so we give you a clear, written treatment plan and cost after your consultation — with no hidden charges. Flexible EMI options are available for larger treatments like implants and makeovers.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Do I need an appointment or can I walk in? <span class="pl">+</span></button><div class="faq-a"><div>We recommend booking so we can give you unhurried time. You can book instantly on WhatsApp or through the form below, and same-day slots are often available — just call to confirm.</div></div></div>
+      <div class="faq-item"><button class="faq-q">Is the clinic hygienic and safe? <span class="pl">+</span></button><div class="faq-a"><div>Absolutely. We follow strict sterilisation protocols — every instrument is autoclaved and single-use items are never reused. Your safety and comfort are our highest priority.</div></div></div>
+      <div class="faq-item"><button class="faq-q">How long does a smile makeover take? <span class="pl">+</span></button><div class="faq-a"><div>It depends on the treatment, but many cosmetic results — like whitening or bonding — are done in a single visit, while veneers and implants are completed over a few planned appointments. We'll give you a clear timeline up front.</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOK / CONTACT -->
+<section class="book" id="book">
+  <div class="wrap book-grid">
+    <div class="book-info reveal">
+      <span class="eyebrow" style="color:#d6336c">Book an Appointment</span>
+      <h2>Your best smile starts with hello</h2>
+      <p class="lead">Message us on WhatsApp or fill the form — we'll confirm your slot and answer any questions. Walk in with a doubt, walk out with a plan.</p>
+
+      <div class="info-row">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M21 16.5v2.6a2 2 0 01-2.2 2A19.8 19.8 0 013 5.2 2 2 0 015 3h2.6a2 2 0 012 1.7c.1.9.3 1.8.6 2.6a2 2 0 01-.5 2.1L8.6 10.6a16 16 0 006 6l1.2-1.2a2 2 0 012.1-.5c.8.3 1.7.5 2.6.6a2 2 0 011.7 2z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <div><b>Call / WhatsApp</b><span><a href="tel:+919980544152">+91 99805 44152</a></span></div>
+      </div>
+      <div class="info-row">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21s-7-5.2-7-10a7 7 0 1114 0c0 4.8-7 10-7 10z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><circle cx="12" cy="11" r="2.5" stroke="currentColor" stroke-width="1.6"/></svg></span>
+        <div><b>Visit Us</b><span>Madhusri Dental Clinic — Dental &amp; Smile Care<br/>Mysuru, Karnataka — full address on request</span></div>
+      </div>
+      <div class="info-row">
+        <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 8v4l3 2M12 3a9 9 0 100 18 9 9 0 000-18z" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
+        <div><b>Clinic Hours</b><span>Mon – Sat: 10:00 AM – 7:00 PM</span></div>
+      </div>
+    </div>
+
+    <div class="form-card reveal">
+      <h3>Request an appointment</h3>
+      <p class="sub">Fill this in and it opens WhatsApp with your details ready to send.</p>
+      <form id="apptForm">
+        <div class="field"><label for="name">Full name</label><input id="name" type="text" placeholder="Your name" required /></div>
+        <div class="field"><label for="phone">Phone number</label><input id="phone" type="tel" placeholder="Your mobile number" required /></div>
+        <div class="field"><label for="service">Treatment needed</label>
+          <select id="service">
+            <option>Dental Implant</option>
+            <option>Smile Makeover / Veneers</option>
+            <option>Teeth Whitening</option>
+            <option>Braces / Clear Aligners</option>
+            <option>Root Canal / Filling</option>
+            <option>Cleaning / Check-up</option>
+            <option>Other / Not sure</option>
+          </select>
+        </div>
+        <div class="field"><label for="msg">Preferred day/time (optional)</label><textarea id="msg" rows="2" placeholder="e.g. Saturday evening"></textarea></div>
+        <button type="submit" class="btn btn-wa">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.519 5.26l-.999 3.648 3.969-1.615zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+          Send on WhatsApp
+        </button>
+        <p class="form-note">We'll never share your details. You can also call us directly at +91 99805 44152.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<section class="map-sec">
+  <iframe src="https://www.google.com/maps?q=Madhusri%20Dental%20Clinic%20Mysuru&output=embed" loading="lazy" title="Madhusri Dental Clinic location"></iframe>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a href="#home" class="brand">
+          <span class="mark" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3c-3 0-4.5 1.3-6 1.3C4 4.3 3 5.6 3 8c0 3.2 1.1 7 2.2 9.6C5.9 19 6.6 21 7.8 21c1.3 0 1.4-1.6 2.1-3.2.5-1 1-1.4 2.1-1.4s1.6.4 2.1 1.4c.7 1.6.8 3.2 2.1 3.2 1.2 0 1.9-2 2.6-3.4C21.9 15 23 11.2 23 8c0-2.4-1-3.7-3-3.7-1.5 0-3 .7-6 .7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <span>Madhusri<small>Dental &amp; Smile Care</small></span>
+        </a>
+        <p>Gentle, modern dentistry for the whole family — from implants and smile makeovers to everyday care you can trust.</p>
+      </div>
+      <div>
+        <h4>Treatments</h4>
+        <ul>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Smile Makeover</a></li>
+          <li><a href="#services">Teeth Whitening</a></li>
+          <li><a href="#services">Braces &amp; Aligners</a></li>
+          <li><a href="#services">Family Dentistry</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get in Touch</h4>
+        <ul>
+          <li><a href="tel:+919980544152">+91 99805 44152</a></li>
+          <li><a href="https://wa.me/919980544152" target="_blank" rel="noopener">WhatsApp Us</a></li>
+          <li><a href="#book">Book Appointment</a></li>
+          <li>Mon – Sat, 10 AM – 7 PM</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="yr"></span> Madhusri Dental Clinic — Dental &amp; Smile Care. All rights reserved.</span>
+      <span>Designed with care.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/919980544152?text=Hi%20Madhusri%20Dental%20Clinic%2C%20I'd%20like%20to%20book%20an%20appointment." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.946C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.519 5.26l-.999 3.648 3.969-1.615zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.074-.148-.669-1.611-.916-2.206-.242-.579-.487-.5-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+<script>
+  // year
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // mobile menu
+  const menuBtn = document.getElementById('menuBtn');
+  const navlinks = document.getElementById('navlinks');
+  menuBtn.addEventListener('click', () => navlinks.classList.toggle('show'));
+  navlinks.querySelectorAll('a').forEach(a => a.addEventListener('click', () => navlinks.classList.remove('show')));
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(q => {
+    q.addEventListener('click', () => {
+      const item = q.parentElement;
+      const open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(i => { i.classList.remove('open'); i.querySelector('.faq-a').style.maxHeight = null; });
+      if (!open) { item.classList.add('open'); const a = item.querySelector('.faq-a'); a.style.maxHeight = a.scrollHeight + 'px'; }
+    });
+  });
+
+  // appointment form -> WhatsApp
+  document.getElementById('apptForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const msg = document.getElementById('msg').value.trim();
+    let text = `Hi Madhusri Dental Clinic, I'd like to book an appointment.\n\nName: ${name}\nPhone: ${phone}\nTreatment: ${service}`;
+    if (msg) text += `\nPreferred time: ${msg}`;
+    window.open(`https://wa.me/919980544152?text=${encodeURIComponent(text)}`, '_blank');
+  });
+
+  // scroll reveal
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(en => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+  // safety net: never leave content hidden if the observer doesn't fire
+  window.addEventListener('load', () => setTimeout(() => {
+    document.querySelectorAll('.reveal:not(.in)').forEach(el => {
+      const r = el.getBoundingClientRect();
+      if (r.top < window.innerHeight * 1.5) el.classList.add('in');
+    });
+  }, 1400));
+</script>
+</body>
+</html>
